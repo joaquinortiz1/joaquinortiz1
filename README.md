@@ -6,8 +6,8 @@ Llevo proyectos desde el levantamiento de requerimientos hasta su puesta en prod
 
 ### Proyectos destacados
 
-- **SMI: Mantenimiento e Inventario de Flota.** Sistema de 7 módulos para una empresa de transporte y logística: registro de equipos por turno, inventario, mantenimiento preventivo por horómetro, hallazgos y checklists de inspección. *React · NestJS · TypeScript · PWA*
-- **[Geo-Campus](https://geocampus.unap.cl).** PWA para ubicar salas, edificios y servicios de la Universidad Arturo Prat desde el teléfono, con guía peatonal. Presentado en INFONOR 2026. *Desarrollado en equipo durante mi práctica profesional.*
+- **SMI: Mantenimiento e Inventario de Flota.** Sistema de 7 módulos para una empresa de transporte y logística: registro de equipos por turno, inventario, mantenimiento preventivo por horómetro, hallazgos y checklists de inspección. *React · NestJS · TypeScript · PWA* · [frontend](https://github.com/bemunozm/smi-frontend) · [backend](https://github.com/bemunozm/smi-backend)
+- **[Geo-Campus](https://geocampus.unap.cl).** PWA para ubicar salas, edificios y servicios de la Universidad Arturo Prat desde el teléfono, con guía peatonal. Presentado en INFONOR 2026. *Desarrollado en equipo durante mi práctica profesional.* · [código](https://github.com/zAlexander19/geolocalizacion)
 - **Plataforma e-learning para una OTEC.** Moodle integrado con WordPress para la gestión de cursos y alumnos. *Moodle · WordPress · PHP · Linux*
 
 ### Tecnologías
